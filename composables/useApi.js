@@ -143,7 +143,7 @@ class RestApi {
   }
   async get_url_upload(acl, content_encoding, content_type, key, platform) {
     let data = { acl, content_encoding, content_type, key, platform };
-    return this.request.put(ENDPOINTS.S3, { body: data });
+    return this.request.post(ENDPOINTS.S3, { body: data });
   }
   async upload_s3(
     key,
